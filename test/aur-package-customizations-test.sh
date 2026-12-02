@@ -43,7 +43,7 @@ assert_version() {
 for attempt in 1 2; do
   bash "$tmp/repo/bin/sync-aur" onlyoffice-bin voxtype-bin
   assert_version onlyoffice-bin 10.0.0-2.1
-  assert_version voxtype-bin 1.3.1-1.1
+  assert_version voxtype-bin 1.3.2-1.1
   cmp "$ROOT/pkgbuilds/voxtype-bin/voxtype-bin.install" \
     "$tmp/repo/pkgbuilds/voxtype-bin/voxtype-bin.install"
   echo "PASS: sync $attempt retains package releases and Voxtype failure guards"
